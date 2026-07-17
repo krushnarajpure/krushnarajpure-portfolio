@@ -52,7 +52,7 @@ const Projects = () => {
         'Performance Optimized'
       ],
       github: 'https://github.com/yaminibisen/portfolio',
-      demo: 'https://yamini-portfolio-y9cd.vercel.app/',
+      demo: 'https://krushnarajpure.vercel.app/',
       image: portfolioImage,
     },
   ];
