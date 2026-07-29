@@ -1,28 +1,28 @@
 import { motion } from 'framer-motion';
 
-const Experience = () => {
-  const experience = {
-    title: 'Frontend Developer Intern',
-    company: 'Athenura Technologies',
-    duration: 'June 2026 – Present',
-    type: 'Internship',
-    location: 'Remote',
-    description: 'Currently working as a Frontend Developer Intern at Athenura Technologies, developing modern, responsive and user-friendly web applications using React.js, Tailwind CSS and JavaScript. Collaborating with the development team to build reusable UI components, integrate REST APIs, and improve overall user experience.',
-    responsibilities: [
-      'Responsive UI Development',
-      'REST API Integration',
-      'Component-Based Architecture',
-      'Performance Optimization',
-      'Team Collaboration',
-      'Git Version Control',
-    ],
-    technologies: ['React.js', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'REST API', 'Git', 'GitHub'],
-  };
+const experience = {
+  title: 'Frontend Developer Intern',
+  company: 'Athenura Technologies',
+  duration: 'June 2026 – Present',
+  type: 'Internship',
+  location: 'Remote',
+  description: 'Currently working as a Frontend Developer Intern at Athenura Technologies, developing modern, responsive and user-friendly web applications using React.js, Tailwind CSS and JavaScript. Collaborating with the development team to build reusable UI components, integrate REST APIs, and improve overall user experience.',
+  responsibilities: [
+    'Responsive UI Development',
+    'REST API Integration',
+    'Component-Based Architecture',
+    'Performance Optimization',
+    'Team Collaboration',
+    'Git Version Control',
+  ],
+  technologies: ['React.js', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'REST API', 'Git', 'GitHub'],
+};
 
+const Experience = () => {
   return (
     <section id="experience" className="section">
       <h2 className="section-title">Experience</h2>
-      
+
       <div className="max-w-[1400px] mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

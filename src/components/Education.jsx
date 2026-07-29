@@ -1,54 +1,53 @@
 import { motion } from 'framer-motion';
 
-const Education = () => {
-  const education = [
-    {
-      degree: 'Bachelor of Technology (B.Tech) in Information Technology',
-      institution: 'Tulsiramji Gaikwad-Patil College of Engineering & Technology, Nagpur',
-      duration: '2025 - 2028',
-      status: 'Currently Pursuing (3rd Year)',
-      icon: '🎓',
-    },
-    {
-      degree: 'Diploma in Electronics & Telecommunication Engineering',
-      institution: 'Maharashtra State Board of Technical Education (MSBTE)',
-      duration: '2023 - 2025',
-      percentage: '84.00%',
-      status: 'Completed',
-      icon: '🎓',
-    },
-    {
-      degree: 'Higher Secondary Certificate (HSC)',
-      institution: 'Maharashtra State Board',
-      duration: '2023',
-      percentage: '69.30%',
-      status: 'Completed',
-      icon: '📚',
-    },
-    {
-      degree: 'Secondary School Certificate (SSC)',
-      institution: 'Maharashtra State Board',
-      duration: '2021',
-      percentage: '77.60%',
-      status: 'Completed',
-      icon: '🏫',
-    },
-    
-  ];
+const educationData = [
+  {
+    degree: 'Bachelor of Technology (B.Tech) in Information Technology',
+    institution: 'Tulsiramji Gaikwad-Patil College of Engineering & Technology, Nagpur',
+    duration: '2025 - 2028',
+    status: 'Currently Pursuing (3rd Year)',
+    icon: '🎓',
+  },
+  {
+    degree: 'Diploma in Electronics & Telecommunication Engineering',
+    institution: 'Maharashtra State Board of Technical Education (MSBTE)',
+    duration: '2023 - 2025',
+    percentage: '84.00%',
+    status: 'Completed',
+    icon: '🎓',
+  },
+  {
+    degree: 'Higher Secondary Certificate (HSC)',
+    institution: 'Maharashtra State Board',
+    duration: '2023',
+    percentage: '69.30%',
+    status: 'Completed',
+    icon: '📚',
+  },
+  {
+    degree: 'Secondary School Certificate (SSC)',
+    institution: 'Maharashtra State Board',
+    duration: '2021',
+    percentage: '77.60%',
+    status: 'Completed',
+    icon: '🏫',
+  },
+];
 
+const Education = () => {
   return (
     <section id="education" className="section">
       <h2 className="section-title">🎓 Education</h2>
       <p className="text-text-secondary font-space text-center mb-12 max-w-2xl mx-auto">
         My academic journey and educational background.
       </p>
-      
+
       <div className="max-w-5xl mx-auto px-4">
         {/* Timeline Line */}
         <div className="relative">
           <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-accent-primary via-accent-secondary to-accent-primary opacity-40"></div>
-          
-          {education.map((edu, index) => (
+
+          {educationData.map((edu, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
@@ -73,7 +72,7 @@ const Education = () => {
                   ease: 'easeInOut',
                 }}
               />
-              
+
               <motion.div
                 className="glass-card p-6 rounded-2xl border border-accent-primary/20 hover:border-accent-primary/50"
                 whileHover={{
@@ -130,11 +129,10 @@ const Education = () => {
                     </motion.div>
                   )}
                   <motion.div
-                    className={`px-4 py-2 rounded-full border ${
-                      edu.status === 'Currently Pursuing'
+                    className={`px-4 py-2 rounded-full border ${edu.status === 'Currently Pursuing'
                         ? 'bg-green-500/10 text-green-400 border-green-500/30'
                         : 'bg-accent-primary/10 text-accent-primary border-accent-primary/30'
-                    }`}
+                      }`}
                     whileHover={{
                       scale: 1.05,
                       boxShadow: edu.status === 'Currently Pursuing'

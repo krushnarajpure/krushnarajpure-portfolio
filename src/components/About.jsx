@@ -1,5 +1,22 @@
 import { motion } from 'framer-motion';
 
+const aboutData = {
+  aboutText:
+    'Computer Science Engineering student passionate about full-stack development. Strong understanding of OOP, DBMS, DSA, SQL, REST APIs, and modern web technologies. Currently focused on building scalable applications using React, Spring Boot, and MySQL.',
+  internshipRole: 'Frontend Developer Intern',
+  internshipCompany: 'Athenura Technologies',
+  internshipDate: 'June 2026 – Present',
+  internshipLocation: 'Remote',
+  quickFacts: {
+    cgpa: '8.50 4th SEM',
+    hackathonWins: '2',
+    projects: '4+',
+    certificates: '6+',
+    location: 'Nagpur, Maharashtra',
+    languages: ['Java', 'React', 'Spring Boot', 'MySQL'],
+  },
+};
+
 const About = () => {
   return (
     <section id="about" className="section">
@@ -25,9 +42,7 @@ const About = () => {
               About Me
             </h3>
             <p className="text-text-secondary font-space text-sm leading-relaxed">
-              Computer Science Engineering student passionate about full-stack development.
-              Strong understanding of OOP, DBMS, DSA, SQL, REST APIs, and modern web technologies.
-              Currently focused on building scalable applications using React, Spring Boot, and MySQL.
+              {aboutData.aboutText}
             </p>
           </motion.div>
 
@@ -44,23 +59,22 @@ const About = () => {
             <div className="space-y-2">
               <div className="flex items-center gap-2">
                 <span className="text-accent-primary">💼</span>
-                <span className="text-white font-space font-semibold">Frontend Developer Intern</span>
+                <span className="text-white font-space font-semibold">{aboutData.internshipRole}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-accent-primary">🏢</span>
-                <span className="text-text-secondary font-space">Athenura Technologies</span>
+                <span className="text-text-secondary font-space">{aboutData.internshipCompany}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-accent-primary">📅</span>
-                <span className="text-text-secondary font-space">June 2026 – Present</span>
+                <span className="text-text-secondary font-space">{aboutData.internshipDate}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-accent-primary">📍</span>
-                <span className="text-text-secondary font-space">Remote</span>
+                <span className="text-text-secondary font-space">{aboutData.internshipLocation}</span>
               </div>
             </div>
           </motion.div>
-
         </motion.div>
 
         {/* Right Column - Quick Facts */}
@@ -87,7 +101,7 @@ const About = () => {
                   <span className="text-xl">🎓</span>
                   <span className="text-white font-space">CGPA</span>
                 </div>
-                <span className="font-orbitron font-bold text-accent-primary">8.50 4th SEM</span>
+                <span className="font-orbitron font-bold text-accent-primary">{aboutData.quickFacts?.cgpa}</span>
               </div>
 
               {/* Hackathon Wins */}
@@ -96,7 +110,7 @@ const About = () => {
                   <span className="text-xl">🏆</span>
                   <span className="text-white font-space">Hackathon Wins</span>
                 </div>
-                <span className="font-orbitron font-bold text-accent-primary">2</span>
+                <span className="font-orbitron font-bold text-accent-primary">{aboutData.quickFacts?.hackathonWins}</span>
               </div>
 
               {/* Projects */}
@@ -105,7 +119,7 @@ const About = () => {
                   <span className="text-xl">💻</span>
                   <span className="text-white font-space">Projects</span>
                 </div>
-                <span className="font-orbitron font-bold text-accent-primary">4+</span>
+                <span className="font-orbitron font-bold text-accent-primary">{aboutData.quickFacts?.projects}</span>
               </div>
 
               {/* Certificates */}
@@ -114,7 +128,7 @@ const About = () => {
                   <span className="text-xl">📜</span>
                   <span className="text-white font-space">Certificates</span>
                 </div>
-                <span className="font-orbitron font-bold text-accent-primary">6+</span>
+                <span className="font-orbitron font-bold text-accent-primary">{aboutData.quickFacts?.certificates}</span>
               </div>
 
               {/* Location */}
@@ -123,7 +137,7 @@ const About = () => {
                   <span className="text-xl">📍</span>
                   <span className="text-white font-space">Location</span>
                 </div>
-                <span className="text-text-secondary font-space">Nagpur, Maharashtra</span>
+                <span className="text-text-secondary font-space">{aboutData.quickFacts?.location}</span>
               </div>
 
               {/* Languages */}
@@ -133,18 +147,11 @@ const About = () => {
                   <span className="text-white font-space font-semibold">Languages</span>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  <span className="px-3 py-1 bg-accent-primary/20 text-accent-primary rounded-full text-xs font-space border border-accent-primary/30">
-                    Java
-                  </span>
-                  <span className="px-3 py-1 bg-accent-primary/20 text-accent-primary rounded-full text-xs font-space border border-accent-primary/30">
-                    React
-                  </span>
-                  <span className="px-3 py-1 bg-accent-primary/20 text-accent-primary rounded-full text-xs font-space border border-accent-primary/30">
-                    Spring Boot
-                  </span>
-                  <span className="px-3 py-1 bg-accent-primary/20 text-accent-primary rounded-full text-xs font-space border border-accent-primary/30">
-                    MySQL
-                  </span>
+                  {aboutData.quickFacts?.languages?.map((language, index) => (
+                    <span key={index} className="px-3 py-1 bg-accent-primary/20 text-accent-primary rounded-full text-xs font-space border border-accent-primary/30">
+                      {language}
+                    </span>
+                  ))}
                 </div>
               </div>
             </div>

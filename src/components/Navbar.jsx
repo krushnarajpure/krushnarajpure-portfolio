@@ -19,7 +19,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const sections = ['home', 'about', 'education', 'skills', 'projects', 'achievements', 'certificates', 'contact', 'footer'];
-    
+
     const observerOptions = {
       root: null,
       rootMargin: '-20% 0px -60% 0px',
@@ -78,9 +78,8 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'glass shadow-lg shadow-accent-primary/10' : ''
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'glass shadow-lg shadow-accent-primary/10' : ''
+        }`}
       style={{
         height: '90px',
         padding: '0 40px',
@@ -123,7 +122,7 @@ const Navbar = () => {
               width: '64px',
               height: '64px',
             }}
-            whileHover={{ 
+            whileHover={{
               scale: 1.08,
               boxShadow: '0 0 20px rgba(0, 245, 195, 0.4)',
             }}
@@ -141,11 +140,10 @@ const Navbar = () => {
               className="relative px-5 py-2 font-space text-sm transition-all duration-300"
               whileHover={{ scale: 1.05 }}
             >
-              <span className={`relative z-10 transition-colors duration-300 ${
-                activeSection === item.id
-                  ? 'text-accent-primary font-semibold'
-                  : 'text-text-secondary hover:text-accent-primary'
-              }`}>
+              <span className={`relative z-10 transition-colors duration-300 ${activeSection === item.id
+                ? 'text-accent-primary font-semibold'
+                : 'text-text-secondary hover:text-accent-primary'
+                }`}>
                 {item.name}
               </span>
               {activeSection === item.id && (
@@ -158,9 +156,8 @@ const Navbar = () => {
                 />
               )}
               <motion.div
-                className={`absolute bottom-0 left-0 h-0.5 bg-accent-primary ${
-                  activeSection === item.id ? 'w-full' : 'w-0'
-                }`}
+                className={`absolute bottom-0 left-0 h-0.5 bg-accent-primary ${activeSection === item.id ? 'w-full' : 'w-0'
+                  }`}
                 whileHover={{ width: '100%' }}
                 transition={{ duration: 0.3 }}
               />
@@ -168,21 +165,23 @@ const Navbar = () => {
           ))}
         </div>
 
-        {/* Right Side CTA Button */}
-        <motion.button
-          onClick={(e) => handleScroll(e, 'contact')}
-          className="hidden lg:flex items-center space-x-2 bg-gradient-to-r from-accent-primary to-accent-secondary text-background-dark font-space text-sm font-semibold py-2.5 px-5 rounded-full border-2 border-accent-primary/50 shadow-lg shadow-accent-primary/30"
-          whileHover={{ 
-            scale: 1.05,
-            boxShadow: '0 0 30px rgba(0, 245, 195, 0.6), 0 0 50px rgba(0, 245, 195, 0.3)',
-          }}
-          whileTap={{ scale: 0.95 }}
-          transition={{ duration: 0.2 }}
-          aria-label="Let's Connect"
-        >
-          <FaPaperPlane size={14} />
-          <span>Let's Connect</span>
-        </motion.button>
+        <div className="hidden lg:flex items-center gap-3">
+          <motion.button
+            onClick={(e) => handleScroll(e, 'contact')}
+            className="items-center space-x-2 bg-gradient-to-r from-accent-primary to-accent-secondary text-background-dark font-space text-sm font-semibold py-2.5 px-5 rounded-full border-2 border-accent-primary/50 shadow-lg shadow-accent-primary/30"
+            whileHover={{
+              scale: 1.05,
+              boxShadow: '0 0 30px rgba(0, 245, 195, 0.6), 0 0 50px rgba(0, 245, 195, 0.3)',
+            }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ duration: 0.2 }}
+            aria-label="Let's Connect"
+          >
+            <FaPaperPlane size={14} />
+            <span>Let's Connect</span>
+          </motion.button>
+
+        </div>
 
         {/* Mobile Menu Button */}
         <button
@@ -236,16 +235,15 @@ const Navbar = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className={`px-6 py-3 rounded-full text-2xl font-space transition-all duration-300 ${
-                    activeSection === item.id
-                      ? 'bg-accent-primary text-white shadow-lg shadow-accent-primary/30'
-                      : 'text-white hover:text-accent-primary'
-                  }`}
+                  className={`px-6 py-3 rounded-full text-2xl font-space transition-all duration-300 ${activeSection === item.id
+                    ? 'bg-accent-primary text-white shadow-lg shadow-accent-primary/30'
+                    : 'text-white hover:text-accent-primary'
+                    }`}
                 >
                   {item.name}
                 </motion.a>
               ))}
-              
+
               {/* Mobile CTA Button */}
               <motion.button
                 onClick={(e) => {
@@ -253,7 +251,7 @@ const Navbar = () => {
                   setMobileMenuOpen(false);
                 }}
                 className="mt-8 flex items-center justify-center space-x-2 bg-gradient-to-r from-accent-primary to-accent-secondary text-background-dark font-space text-sm font-semibold py-3 px-6 rounded-full border-2 border-accent-primary/50 shadow-lg shadow-accent-primary/30 w-full max-w-xs"
-                whileHover={{ 
+                whileHover={{
                   scale: 1.05,
                   boxShadow: '0 0 30px rgba(0, 245, 195, 0.6)',
                 }}
@@ -264,6 +262,7 @@ const Navbar = () => {
                 <FaPaperPlane size={16} />
                 <span>Let's Connect</span>
               </motion.button>
+
             </div>
           </motion.div>
         )}

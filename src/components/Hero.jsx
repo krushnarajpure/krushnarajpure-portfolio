@@ -1,13 +1,14 @@
 import { useState, useEffect } from 'react';
 import { FaGithub, FaLinkedin, FaArrowRight, FaDownload, FaRocket, FaGraduationCap, FaTrophy, FaLaptopCode, FaCertificate } from 'react-icons/fa';
 import { motion } from 'framer-motion';
-import profileImage from '../profile/Yamini.jpg - Copy.jpeg';
+import defaultProfileImage from '../profile/Yamini.jpg - Copy.jpeg';
 
 const Hero = () => {
   const [text, setText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
   const [loopNum, setLoopNum] = useState(0);
   const [typingSpeed, setTypingSpeed] = useState(80);
+  const [profileImage] = useState(defaultProfileImage);
 
   const roles = ['Java Full Stack Developer', 'Frontend Developer', 'Backend Developer', 'React Developer', 'Spring Boot Developer', 'Software Developer'];
 
@@ -88,7 +89,8 @@ const Hero = () => {
 
             <div className="flex flex-wrap gap-4 mb-8 justify-center lg:justify-start">
               <motion.a
-                href="/resume/krushna_bandu_rajpure_Resume.pdf"
+                href="/resume/Krushna_bandu_rajpure_Resume.pdf"
+                download
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary flex items-center space-x-2 relative overflow-hidden group"
@@ -183,7 +185,7 @@ const Hero = () => {
             </div>
           </motion.div>
 
-          {/* Right Side - Profile Dashboard */}
+          {/* Right Side - Profile */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}

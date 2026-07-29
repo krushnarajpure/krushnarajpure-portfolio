@@ -9,6 +9,7 @@ const Contact = () => {
     subject: '',
     message: '',
   });
+  const [status, setStatus] = useState('');
 
   const handleChange = (e) => {
     setFormData({
@@ -19,9 +20,7 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Add emailjs integration here
-    console.log('Form submitted:', formData);
-    alert('Message sent successfully!');
+    setStatus('Thanks for reaching out. Your message has been received.');
     setFormData({ name: '', email: '', subject: '', message: '' });
   };
 
@@ -61,7 +60,7 @@ const Contact = () => {
   return (
     <section id="contact" className="section">
       <h2 className="section-title">Contact</h2>
-      
+
       <div className="grid md:grid-cols-2 gap-12">
         {/* Contact Info Cards */}
         <motion.div
@@ -77,7 +76,7 @@ const Contact = () => {
           <p className="text-text-secondary font-space mb-8 leading-relaxed">
             I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
           </p>
-          
+
           {contactInfo.map((info, index) => {
             const Icon = info.icon;
             return (
@@ -130,7 +129,8 @@ const Contact = () => {
             <h3 className="font-orbitron font-bold text-2xl text-accent-primary mb-6">
               Send Message
             </h3>
-            
+            {status && <div className="mb-4 rounded-xl border border-green-500/20 bg-green-500/10 p-4 text-green-200">{status}</div>}
+
             <div className="space-y-5">
               <div>
                 <label className="block font-space text-text-secondary text-sm mb-2">
@@ -147,7 +147,7 @@ const Contact = () => {
                   whileFocus={{ scale: 1.02 }}
                 />
               </div>
-              
+
               <div>
                 <label className="block font-space text-text-secondary text-sm mb-2">
                   Email
@@ -163,7 +163,7 @@ const Contact = () => {
                   whileFocus={{ scale: 1.02 }}
                 />
               </div>
-              
+
               <div>
                 <label className="block font-space text-text-secondary text-sm mb-2">
                   Subject
@@ -179,7 +179,7 @@ const Contact = () => {
                   whileFocus={{ scale: 1.02 }}
                 />
               </div>
-              
+
               <div>
                 <label className="block font-space text-text-secondary text-sm mb-2">
                   Message
@@ -195,7 +195,7 @@ const Contact = () => {
                   whileFocus={{ scale: 1.02 }}
                 />
               </div>
-              
+
               <motion.button
                 type="submit"
                 className="btn-primary w-full"

@@ -42,7 +42,7 @@ const Footer = () => {
     },
     {
       icon: FaFileDownload,
-      href: '/resume/krushna_bandu_rajpure_Resume.pdf',
+      href: '/resume/Krushna_bandu_rajpure_Resume.pdf',
       label: 'Resume',
       download: true,
     },
@@ -80,14 +80,14 @@ const Footer = () => {
                 alt="KR Logo"
                 className="object-contain mx-auto lg:mx-0 mb-6"
                 style={{ width: '80px', height: '80px' }}
-                whileHover={{ 
+                whileHover={{
                   scale: 1.1,
                   rotate: 5,
                 }}
                 transition={{ duration: 0.3 }}
               />
               <h3 className="font-orbitron font-bold text-2xl text-white mb-2">
-                 Krushna Rajpure
+                Krushna Rajpure
               </h3>
               <p className="text-accent-primary font-space text-base mb-4 font-semibold">
                 Aspiring Java Full Stack Developer
@@ -114,7 +114,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center lg:justify-start gap-3 text-text-secondary font-space text-sm p-3 rounded-xl bg-background-card/40 backdrop-blur-sm border border-accent-primary/20 hover:border-accent-primary/50 transition-all duration-300"
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.02,
                     x: 5,
                   }}
@@ -126,7 +126,7 @@ const Footer = () => {
                 <motion.a
                   href="tel:+919860894960"
                   className="flex items-center justify-center lg:justify-start gap-3 text-text-secondary font-space text-sm p-3 rounded-xl bg-background-card/40 backdrop-blur-sm border border-accent-primary/20 hover:border-accent-primary/50 transition-all duration-300"
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.02,
                     x: 5,
                   }}
@@ -138,7 +138,7 @@ const Footer = () => {
                 <motion.a
                   href="mailto:krushnarajpure93@gmail.com"
                   className="flex items-center justify-center lg:justify-start gap-3 text-text-secondary font-space text-sm p-3 rounded-xl bg-background-card/40 backdrop-blur-sm border border-accent-primary/20 hover:border-accent-primary/50 transition-all duration-300"
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.02,
                     x: 5,
                   }}
@@ -173,7 +173,7 @@ const Footer = () => {
                       download={link.download ? true : undefined}
                       className="w-12 h-12 bg-background-card/80 backdrop-blur-sm rounded-full flex items-center justify-center border border-accent-primary/30 text-accent-primary hover:border-accent-primary transition-all duration-300"
                       aria-label={link.label}
-                      whileHover={{ 
+                      whileHover={{
                         scale: 1.15,
                         rotate: 10,
                         boxShadow: '0 0 25px rgba(0, 245, 195, 0.5)',
@@ -246,17 +246,17 @@ const Footer = () => {
             className="fixed bottom-8 right-8 w-16 h-16 bg-gradient-to-br from-accent-primary to-accent-secondary rounded-full flex items-center justify-center text-background-dark border-2 border-accent-primary/50 z-50 shadow-lg shadow-accent-primary/30"
             aria-label="Back to top"
             initial={{ opacity: 0, scale: 0, y: 50 }}
-            animate={{ 
-              opacity: 1, 
-              scale: 1, 
+            animate={{
+              opacity: 1,
+              scale: 1,
               y: 0,
             }}
-            exit={{ 
-              opacity: 0, 
-              scale: 0, 
+            exit={{
+              opacity: 0,
+              scale: 0,
               y: 50,
             }}
-            whileHover={{ 
+            whileHover={{
               scale: 1.15,
               boxShadow: '0 0 40px rgba(0, 245, 195, 0.8), 0 0 60px rgba(0, 245, 195, 0.4)',
             }}
@@ -268,7 +268,7 @@ const Footer = () => {
             }}
           >
             <motion.div
-              animate={{ 
+              animate={{
                 y: [0, -5, 0],
               }}
               transition={{

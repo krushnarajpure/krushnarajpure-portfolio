@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FaEye, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaExternalLinkAlt } from 'react-icons/fa';
 import javaCertificate from '../certificate/eduskills-java.png';
 import ibmCertificate from '../certificate/ibm.png';
 import jsCertificate from '../certificate/javascript.png';
@@ -7,68 +7,68 @@ import reactCertificate from '../certificate/react.png';
 import sqlCertificate from '../certificate/sql.png';
 import webDevCertificate from '../certificate/web-development.png';
 
-const Certificates = () => {
-  const certificates = [
-    {
-      title: 'Python Internship Certificate',
-      issuer: 'iBase Electrosoft LLP',
-      year: '2025',
-      date: '29 Sep 2025 - 04 Oct 2025',
-      image: javaCertificate,
-      logo: 'iBase',
-      link: javaCertificate,
-    },
-    {
-      title: 'Artificial Intelligence Fundamentals',
-      issuer: 'IBM',
-      year: '2024',
-      date: 'May 2024',
-      image: ibmCertificate,
-      logo: 'IBM',
-      link: ibmCertificate,
-    },
-    {
-      title: 'Digital Productivity with AI',
-      issuer: 'YuWaah Generation Unlimited (UNICEF)',
-      year: '2026',
-      date: 'January 22, 2026',
-      image: webDevCertificate,
-      logo: 'UNICEF',
-      link: webDevCertificate,
-    },
-    {
-      title: 'Artificial Intelligence Fundamentals',
-      issuer: 'IBM SkillsBuild',
-      year: '2025',
-      date: 'Dec 22, 2025',
-      image: reactCertificate,
-      logo: 'IBM',
-      link: reactCertificate,
-    },
-    {
-      title: 'Cyber Job Simulation',
-      issuer: 'Deloitte',
-      year: '2026',
-      date: 'January 23, 2026',
-      image: jsCertificate,
-      logo: 'Deloitte',
-      link: jsCertificate,
-    },
-    {
-      title: 'SQL Deep Dive',
-      issuer: 'IT Vedant',
-      year: '2026',
-      date: 'May 2026',
-      image: sqlCertificate,
-      logo: 'IT Vedant',
-      link: sqlCertificate,
-    },
-  ];
+const certificates = [
+  {
+    title: 'Python Internship Certificate',
+    issuer: 'iBase Electrosoft LLP',
+    year: '2025',
+    date: '29 Sep 2025 - 04 Oct 2025',
+    imageUrl: javaCertificate,
+    logo: 'iBase',
+    link: javaCertificate,
+  },
+  {
+    title: 'Artificial Intelligence Fundamentals',
+    issuer: 'IBM',
+    year: '2024',
+    date: 'May 2024',
+    imageUrl: ibmCertificate,
+    logo: 'IBM',
+    link: ibmCertificate,
+  },
+  {
+    title: 'Digital Productivity with AI',
+    issuer: 'YuWaah Generation Unlimited (UNICEF)',
+    year: '2026',
+    date: 'January 22, 2026',
+    imageUrl: webDevCertificate,
+    logo: 'UNICEF',
+    link: webDevCertificate,
+  },
+  {
+    title: 'Artificial Intelligence Fundamentals',
+    issuer: 'IBM SkillsBuild',
+    year: '2025',
+    date: 'Dec 22, 2025',
+    imageUrl: reactCertificate,
+    logo: 'IBM',
+    link: reactCertificate,
+  },
+  {
+    title: 'Cyber Job Simulation',
+    issuer: 'Deloitte',
+    year: '2026',
+    date: 'January 23, 2026',
+    imageUrl: jsCertificate,
+    logo: 'Deloitte',
+    link: jsCertificate,
+  },
+  {
+    title: 'SQL Deep Dive',
+    issuer: 'IT Vedant',
+    year: '2026',
+    date: 'May 2026',
+    imageUrl: sqlCertificate,
+    logo: 'IT Vedant',
+    link: sqlCertificate,
+  },
+];
 
+const Certificates = () => {
   return (
     <section id="certificates" className="section">
       <h2 className="section-title">Certificates</h2>
-      
+
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {certificates.map((cert, index) => (
           <motion.div
@@ -88,14 +88,14 @@ const Certificates = () => {
             {/* Certificate Preview Image */}
             <div className="relative h-56 overflow-hidden">
               <motion.img
-                src={cert.image}
+                src={cert.imageUrl || cert.image}
                 alt={cert.title}
                 className="w-full h-full object-cover"
                 whileHover={{ scale: 1.1 }}
                 transition={{ duration: 0.5 }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background-card to-transparent opacity-70" />
-              
+
               {/* Organization Logo Badge */}
               <div className="absolute top-4 left-4 px-4 py-2 bg-background-card/90 backdrop-blur-sm rounded-full text-xs font-space text-accent-primary border border-accent-primary/30">
                 {cert.logo}
@@ -120,7 +120,7 @@ const Certificates = () => {
                 rel="noopener noreferrer"
                 className="btn-primary flex items-center justify-center space-x-2 text-xs py-2.5 px-4 w-full"
                 aria-label={`View ${cert.title} Certificate`}
-                whileHover={{ 
+                whileHover={{
                   scale: 1.05,
                   boxShadow: '0 0 20px rgba(0, 245, 195, 0.5)',
                 }}
