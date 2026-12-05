@@ -87,7 +87,7 @@ const Footer = () => {
                 transition={{ duration: 0.3 }}
               />
               <h3 className="font-orbitron font-bold text-2xl text-white mb-2">
-                Krushna Rajpure
+                Krushna Bandu Rajpure
               </h3>
               <p className="text-accent-primary font-space text-base mb-4 font-semibold">
                 Aspiring Java Full Stack Developer

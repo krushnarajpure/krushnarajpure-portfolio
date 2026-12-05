@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krushnarajpure.vercel.app/sitemap.xml
